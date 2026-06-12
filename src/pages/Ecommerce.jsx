@@ -4,7 +4,7 @@ import { GoPrimitiveDot } from 'react-icons/go';
 import { IoIosMore } from 'react-icons/io';
 import { DropDownListComponent } from '@syncfusion/ej2-react-dropdowns';
 
-import { Stacked, Pie, Button, LineChart, SparkLine } from '../components';
+import { Stacked, Pie, LineChart, SparkLine } from '../components';
 import { earningData, medicalproBranding, recentTransactions, weeklyStats, dropdownData, SparklineAreaData, ecomPieChartData } from '../data/dummy';
 import { useStateContext } from '../contexts/ContextProvider';
 import product9 from '../data/product9.jpg';
@@ -36,12 +36,12 @@ const Ecommerce = () => {
             </button>
           </div>
           <div className="mt-6">
-            <Button
+            {/* <Button
               color="white"
               bgColor={currentColor}
               text="Download"
               borderRadius="10px"
-            />
+            /> */}
           </div>
         </div>
         <div className="flex m-3 flex-wrap justify-center gap-1 items-center">
@@ -106,12 +106,12 @@ const Ecommerce = () => {
                 <SparkLine currentColor={currentColor} id="line-sparkLine" type="Line" height="80px" width="250px" data={SparklineAreaData} color={currentColor} />
               </div>
               <div className="mt-10">
-                <Button
+                {/* <Button
                   color="white"
                   bgColor={currentColor}
                   text="Download Report"
                   borderRadius="10px"
-                />
+                /> */}
               </div>
             </div>
             <div>
@@ -182,12 +182,12 @@ const Ecommerce = () => {
           </div>
           <div className="flex justify-between items-center mt-5 border-t-1 border-color">
             <div className="mt-3">
-              <Button
+              {/* <Button
                 color="white"
                 bgColor={currentColor}
                 text="Add"
                 borderRadius="10px"
-              />
+              /> */}
             </div>
 
             <p className="text-gray-400 text-sm">36 Recent Transactions</p>
@@ -283,12 +283,12 @@ const Ecommerce = () => {
           </div>
           <div className="flex justify-between items-center mt-5 border-t-1 border-color">
             <div className="mt-3">
-              <Button
+              {/* <Button
                 color="white"
                 bgColor={currentColor}
                 text="Add"
                 borderRadius="10px"
-              />
+              /> */}
             </div>
 
             <p className="text-gray-400 text-sm">36 Recent Transactions</p>
@@ -315,12 +315,12 @@ const Ecommerce = () => {
                 here. There could be some great info.
               </p>
               <div className="mt-3">
-                <Button
+                {/* <Button
                   color="white"
                   bgColor={currentColor}
                   text="Read More"
                   borderRadius="10px"
-                />
+                /> */}
               </div>
             </div>
           </div>
